@@ -1,4 +1,58 @@
 
 
 #Ignore vscode AI rules
-.github\instructions\codacy.instructions.md
+
+# Generated .gitignore — common Python + Jupyter ignores
+.github/instructions/codacy.instructions.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data, models, outputs
+models/
+data/
+outputs/
+*.h5
+*.pt
+
+# Logs
+*.log
+
+# GeoTIFF intermediate
+*.aux
+*.ovr
+
+# Ignore large files/extensions often used
+*.tif
+*.tiff
+
+# Ignore cache and temporary files
+*.tmp
+*~
+
+# Keep README and project files tracked
+!README.md
